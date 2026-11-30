@@ -1,19 +1,20 @@
-# Organising and speaking at the AABR 40/40 Forum (40th anniversary)
+# Organising the AABR 40/40 Forum (40th anniversary)
 
 - **Employer / dates:** Australian Association of Bush Regenerators (AABR), volunteer working group, 2026 (about 3 months, leading up to the forum on 27 November 2026)
-- **NSW capabilities (rough level):** Plan and Prioritise (Adept); Work Collaboratively (Adept); Communicate Effectively (Intermediate–Adept); Value Diversity and Inclusion (Intermediate); Commit to Customer Service (Intermediate); Technology (Intermediate); Display Resilience and Courage (Intermediate)
-- **Skills / keywords:** event coordination, event administration and planning, forum, guest speakers, presenter liaison, DCCEEW presenters and workshops, stakeholder engagement, professional networks, run sheet, program, Slido, audience questions and feedback, event technology, troubleshooting, public speaking, guest speaker, cultural diversity, inclusion, Excel, Google Drive, registrations, purchasing, volunteer working group, bush regeneration sector, AABR, hybrid event
+- **NSW capabilities (rough level):** Plan and Prioritise (Adept); Work Collaboratively (Adept); Communicate Effectively (Intermediate–Adept); Display Resilience and Courage (Intermediate); Think and Solve Problems (Intermediate); Commit to Customer Service (Intermediate); Technology (Intermediate); Project Management (Intermediate)
+- **Skills / keywords:** event coordination, event administration and planning, minutes, action follow-up, committee reporting, secretariat, correspondence, forum, guest speakers, presenter liaison, DCCEEW presenters and workshops, stakeholder engagement, professional networks, run sheet, program, Slido, audience questions and feedback, session timing, moderation, Zoom, event technology, troubleshooting, Excel, Google Drive, registrations, purchasing, volunteer working group, bush regeneration sector, AABR, hybrid event
 
 ## Situation
-AABR, the peak body for bush regenerators in Australia, held the AABR 40/40 Forum on 27 November 2026 in Surry Hills to celebrate its 40th anniversary: a day of talks and workshops, run as a hybrid event (in person and online), with 14 speakers. It was organised by a working group of 8 people, including paid AABR staff, and the main organiser had a heavy workload.
+AABR, the peak body for bush regenerators in Australia, held the AABR 40/40 Forum on 27 November 2026 in Surry Hills to celebrate its 40th anniversary: a hybrid day of talks and workshops (in person and online), with 14 speakers and presenters. It was organised by a working group of 8 people, including paid AABR staff, and the main organiser had a heavy workload.
 
 ## Task
-As a volunteer member of the working group, co-deliver the forum's admin and planning, coordinate the guest speakers, presenters and workshops, and run the technology on the day. I was also invited to speak.
+As a volunteer member of the working group, co-deliver the forum's admin and planning, coordinate the speakers, presenters and workshops, and run the technology on the day. I was also a guest speaker (see `aabr-forum-talk-cultural-diversity.md`).
 
 ## Action
 - Attended weekly working group meetings over about 3 months (more often as the deadline got closer), putting in about 6 hours a week on average.
-- Sourced guest speakers through my own professional network and the wider working group's network, including presenters and workshops from the NSW Department of Climate Change, Energy, the Environment and Water (DCCEEW).
-- Liaised with all 14 speakers and presenters: drafted invitation and briefing emails, notified them of arrangements, collected their bios, slides and abstracts by deadline, and identified the materials each one needed.
+- Took minutes at working group meetings, followed up actions, and reported to the working group committee.
+- Sourced speakers through my own professional network and the wider working group's, including 4 presenters from the NSW Department of Climate Change, Energy, the Environment and Water (DCCEEW), who delivered 2 talks and 1 workshop.
+- Liaised with all 14 speakers and presenters: drafted the invitation and briefing emails that went out to presenters and workshop leaders, notified them of arrangements, collected their bios, slides and abstracts by deadline, and identified the materials each one needed.
 - Managed communication with the DCCEEW presenters before the forum and was their contact on the day.
 - Coordinated late-confirmed presenters by email to get their details in on time.
 - Built and updated the forum program and run sheet.
@@ -22,12 +23,14 @@ As a volunteer member of the working group, co-deliver the forum's admin and pla
 - Purchased and organised materials and gifts for presenters.
 - Kept speaker, logistics and admin information organised in Excel and Google Drive so the whole group could work from it.
 - Noticed small tasks that had been missed or not accounted for because of the main organiser's workload, and picked them up without being asked.
-- Managed the technology on the day, working through technical challenges as they came up. [CHECK: what went wrong and how you fixed it]
-- Presented as a guest speaker, with a talk on increasing cultural diversity in the bush regeneration industry. [CHECK: length, audience size, key messages, any feedback]
-- [CHECK: did you also run session timing and help moderate audience questions on the day, as planned?]
+- On the day:
+  - Managed the event technology. When we couldn't sign into the Zoom account because its verification process wasn't working, I asked to use the venue's Zoom account, set up a new meeting and sent out the new link, so online attendees could still join.
+  - Kept an eye on session timing.
+  - Helped moderate audience questions.
 
 ## Result
-- Over 300 people attended the day of talks and workshops.
-- 14 speakers and presenters coordinated, including DCCEEW presenters and workshops.
+- 300+ people attended the hybrid day of talks and workshops.
+- 14 speakers and presenters coordinated, including 4 DCCEEW presenters (2 talks and 1 workshop).
+- Online attendees still joined despite the Zoom sign-in failure on the day.
 - Slido captured audience questions, comments and feedback for the organisers.
-- My work on the group led to an invitation to join the AABR Board.
+- My work on the group led to an invitation to join the AABR Board (not yet accepted as of 30 Nov 2026).

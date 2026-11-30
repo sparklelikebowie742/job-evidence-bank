@@ -18,7 +18,7 @@ I plan works around the seasons and site conditions, supervise and train Bushcar
 - **Community and volunteers:** Bushcare supervision, safety inductions, training, school and community planting events, landholder weed education.
 - **Training and communication:** trained 10+ new staff and volunteers on the job; supervised a work experience student; presented scientific ideas to academics, teachers and students; wrote guides and info sheets on environmental issues and biosecurity for landholders.
 - **WHS:** toolbox talks, risk identification and controls, chemical records and storage, incident reporting, first aid.
-- **Technology:** ArcGIS and ArcGIS Online, Field Maps, Survey123, BioNet, NatureMapr, GPS, Smartsheet, Ci Anywhere, SolvSafety, council mapping software, Microsoft Office, MS Teams, Moodle.
+- **Technology:** ArcGIS and ArcGIS Online, Field Maps, Survey123, BioNet, NatureMapr, GPS, Smartsheet, Ci Anywhere, SolvSafety, Content Manager (TRIM), SharePoint, council mapping software, Microsoft Office, MS Teams, Zoom, Slido, Moodle.
 
 ## Professional experience
 
@@ -40,7 +40,7 @@ I plan works around the seasons and site conditions, supervise and train Bushcar
   - investigate on site
   - procure contractors through Ci Anywhere
   - keep customers informed through to resolution
-- Plan and schedule works using ArcGIS Online, Smartsheet, Excel and Ci Anywhere. Researched Smartsheet as a scheduling tool and demonstrated it to the team.
+- Plan and schedule works using ArcGIS Online, Smartsheet, Excel and Ci Anywhere. Researched Smartsheet as a scheduling tool and introduced it to the team, who now use it to track sites, works done, revisit times, weeds controlled and photos.
 - Complete WHS forms and incident reports in SolvSafety.
 
 ### Bushland Field Officer
@@ -55,7 +55,7 @@ I plan works around the seasons and site conditions, supervise and train Bushcar
   - grasses in spring before seeding
   - winter-active vines in winter
 - Prioritised the most infested sites and scheduled strict follow-up for local priority weeds.
-- Mapped priority weeds across all 42 sites in ArcGIS to schedule follow-up under the Biosecurity Act 2015.
+- Maintained and added to council's ArcGIS map of priority weeds across all 42 sites to schedule follow-up under the Biosecurity Act 2015.
 - Led or co-led 10+ revegetation projects, planting 20,000+ native plants in one year with 80% survival. The largest was 3,600 sqm of Robertson Rainforest, planted with schools, community groups and volunteers, with fortnightly follow-up.
 - Propagated and planted 2,000+ Endangered *Eucalyptus macarthurii* (Camden Woollybutt) in one year from Saving our Species seed.
 - Ran the community nursery for six months while the nursery officer was on secondment, learning the role within a week:
@@ -88,13 +88,17 @@ I plan works around the seasons and site conditions, supervise and train Bushcar
 - Oversaw a team of four handling 10,000+ competition entries in line with competition regulations.
 - Delivered two awards events for up to 150 guests each (one of them inaugural), on time and within budgets of up to $30,000.
 - Sourced and compared supplier quotes, recommended suppliers, processed purchase orders, and handled fees and refunds.
+- Wrote formal letters to exhibitors, including notices of breaches in their use of the Sydney Royal medal.
+- Booked travel and hotels, and handled personal details of judges, exhibitors, volunteers and competition winners confidentially.
 
 ### Graduate Consultant
 **Nous Group** | March – October 2023
 
 - Co-designed a framework to overhaul the NSW Government's Conservation and Threatened Species functions. A separate delivery team later implemented it.
 - Ran stakeholder consultation for NSW Environment and Heritage and other government clients, and synthesised the input into findings and recommendations.
-- Prepared reports and presentations for senior government stakeholders, and met timelines across concurrent engagements.
+- Wrote briefing notes for managers and directors on all my projects, and liaised closely with C-suite executives.
+- Restructured the reporting format for committees in a NSW local health district.
+- Prepared reports and presentations for senior government stakeholders, handled confidential client material, and met timelines across concurrent engagements.
 
 ## Other field research
 
@@ -125,10 +129,11 @@ I plan works around the seasons and site conditions, supervise and train Bushcar
 **Australian Association of Bush Regenerators (AABR)** | 2026 (about 3 months)
 
 - Co-delivered the admin and planning for AABR's 40th anniversary forum (27 November 2026, Surry Hills), a hybrid day of talks and workshops attended by 300+ people, as part of a working group of 8 including paid AABR staff.
-- Coordinated all 14 speakers and presenters, including presenters and workshops sourced from DCCEEW: invitations, briefings, bios, slides and materials, chasing late-confirmed presenters, and on-the-day liaison.
+- Took minutes at working group meetings, followed up actions and reported to the working group committee.
+- Coordinated all 14 speakers and presenters, including 4 DCCEEW presenters (2 talks and a workshop): drafted invitation and briefing emails, collected bios, slides and materials, chased late confirmations, and liaised with presenters on the day.
 - Built the program and run sheet, created a Slido for audience questions, comments and feedback, and handled registrations and attendee enquiries.
-- Managed the event technology on the day, working through technical problems as they came up.
-- Presented a talk on increasing cultural diversity in the bush regeneration industry.
+- Ran the event technology on the day, kept sessions to time and helped moderate audience questions. When the Zoom account's sign-in verification failed, set up a new meeting through the venue's account and sent out a new link so online attendees could still join.
+- Gave a 15-minute talk on increasing cultural diversity in the bush regeneration industry to 300+ attendees, with strongly positive feedback.
 - Purchased materials and presenter gifts, kept all forum information organised in Excel and Google Drive, and picked up overlooked tasks to take pressure off the main organiser.
 - Invited to join the AABR Board as a result of this work.
 

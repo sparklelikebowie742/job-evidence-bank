@@ -56,11 +56,11 @@ Sectors: NSW Government, local council, private / not-for-profit.
 - Class C manual driver's licence, with 4WD experience
 
 ## Tools and systems
-ArcGIS / ArcGIS Online, ArcGIS Field Maps, Survey123, council enterprise mapping software, BioNet, NatureMapr, GPS, Smartsheet, Ci Anywhere, SolvSafety, Microsoft Office (Excel, Word, PowerPoint, Outlook), MS Teams (daily), Moodle (about 12 years as a student).
+ArcGIS / ArcGIS Online, ArcGIS Field Maps, Survey123, council enterprise mapping software, BioNet, NatureMapr, GPS, Smartsheet, Ci Anywhere, SolvSafety, Content Manager (TRIM), SharePoint, Microsoft Office (Excel, Word, PowerPoint, Outlook), MS Teams (daily), Zoom, Slido, Google Drive, Moodle (about 12 years as a student).
 
 ## Volunteering
 - Bushcare volunteer, Northern Beaches Bushcare and Lane Cove Bushcare, about 3 years in total.
-- Volunteer working group member, AABR 40/40 Forum (Australian Association of Bush Regenerators' 40th anniversary forum, 27 Nov 2026, Surry Hills), 2026: about 3 months, ~6 hours a week. Co-delivered admin and planning, coordinated 14 speakers (including DCCEEW presenters and workshops), ran Slido and the event tech on the day; 300+ attendees (hybrid). Also a guest speaker: talk on increasing cultural diversity in the bush regeneration industry. Invited to join the AABR Board as a result.
+- Volunteer working group member, AABR 40/40 Forum (Australian Association of Bush Regenerators' 40th anniversary forum, 27 Nov 2026, Surry Hills), 2026: about 3 months, ~6 hours a week. Co-delivered admin and planning, took minutes and followed up actions, coordinated 14 speakers (including 4 DCCEEW presenters: 2 talks, 1 workshop), ran Slido and the event tech on the day; 300+ attendees (hybrid). Also a guest speaker: 15-minute talk on increasing cultural diversity in the bush regeneration industry. Invited to join the AABR Board (not yet accepted).
 
 ## Referees
 - Available on request (Estella will add details herself).
