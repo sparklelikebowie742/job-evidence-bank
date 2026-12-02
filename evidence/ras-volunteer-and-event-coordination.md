@@ -2,7 +2,7 @@
 
 - **Employer / dates:** Royal Agricultural Society of NSW, Jan – Nov 2024
 - **NSW capabilities (rough level):** Plan and Prioritise (Adept); Finance (Intermediate); Procurement and Contract Management (Intermediate); Act with Integrity (Intermediate); Manage and Develop People (Intermediate); Communicate Effectively (Intermediate)
-- **Skills / keywords:** volunteer coordination, recruitment, scheduling, conflict-of-interest checks, event management, budget, supplier quotes, purchase orders, stakeholder correspondence, team supervision, regulations, administration
+- **Skills / keywords:** formal letters, breach notices, Sydney Royal medal, confidential personal information, travel and accommodation bookings, volunteer coordination, recruitment, scheduling, conflict-of-interest checks, event management, budget, supplier quotes, purchase orders, stakeholder correspondence, team supervision, regulations, administration
 
 ## Situation
 The Royal Agricultural Society runs large competitions judged by volunteers, plus awards events.
@@ -16,8 +16,12 @@ Coordinate volunteer judges and stewards, manage competition entries, and delive
 - Delivered two major awards events end to end, one of them an inaugural event, with budgets of up to $30,000.
 - Sourced competing supplier quotes, recommended suppliers with price justification, and processed purchase orders.
 - Processed entry fees, dinner fees and refunds, and managed correspondence with exhibitors and stakeholders.
+- Wrote formal letters to exhibitors, including letters informing exhibitors of breaches in their use of the Sydney Royal medal.
+- Booked travel and hotels.
+- Handled the personal details of judges, exhibitors and volunteers, and competition winners, confidentially.
 
 ## Result
 - 1,000+ volunteers scheduled across 11 competitions.
 - 10,000+ entries handled in line with regulations.
 - Two events for up to 150 guests each, delivered on time and within budget (up to $30,000).
+- Breaches of Sydney Royal medal use addressed formally in writing.
