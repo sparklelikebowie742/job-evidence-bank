@@ -18,7 +18,7 @@ Manage bush regeneration across all 42 sites: about half independently, the rest
   - vines still active in winter treated then
 - Put the most heavily infested sites first, and scheduled sites with local priority weeds into the yearly program for strict follow-up.
 - Set treatment method and visit frequency for each site based on vegetation community, weed density, site size and weed species. Re-sequenced works when weather intervened.
-- Mapped priority weeds across all 42 sites in ArcGIS (species, location, treatment date, herbicide) to schedule follow-up under the Biosecurity Act 2015.
+- Maintained and added to council's ArcGIS map of priority weeds across all 42 sites (species, location, treatment date, herbicide) to schedule follow-up under the Biosecurity Act 2015. (I didn't set the map up.)
 - Trained new team members on site.
 
 ## Result
