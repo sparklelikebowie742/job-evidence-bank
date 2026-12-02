@@ -1,6 +1,6 @@
 # Estella Xia
 
-estella.xia@outlook.com | 0478 479 771 | www.linkedin.com/in/estellaxia
+estella.xia@outlook.com | (+61) 478 479 771 | www.linkedin.com/in/estellaxia
 
 ## Professional summary
 
@@ -31,8 +31,8 @@ I also bring first-hand knowledge of NSW conservation work. At Nous Group I help
 - Co-delivered a National Tree Day planting for 90 participants with an external partner team. Recognised through council's staff recognition program.
 - Deliver programmed bush regeneration across 13 reserves, keeping incident reports, chemical spray records and timesheets accurate and up to date.
 
-### Working Group Member and Guest Speaker (volunteer)
-**Australian Association of Bush Regenerators (AABR), AABR 40/40 Forum** | 2026 (about 3 months)
+### Working Group Member and Guest Speaker, AABR 40/40 Forum (volunteer)
+**Australian Association of Bush Regenerators (AABR)** | 2026 (about 3 months)
 
 - Co-delivered the admin and planning for AABR's 40th anniversary forum (27 November 2026), a hybrid day of talks and workshops for 300+ people, in a working group of 8 including paid AABR staff.
 - Took minutes at working group meetings, followed up actions and reported to the working group committee.
@@ -81,8 +81,8 @@ I also bring first-hand knowledge of NSW conservation work. At Nous Group I help
 
 ## Education
 
-- Bachelor of Animal and Veterinary Bioscience (First Class Honours), University of Sydney, 2022. Major: Wildlife Conservation and Management.
-- Certificate III in Conservation and Ecosystem Management, Ryde TAFE NSW, 2024.
+- **Certificate III in Conservation and Ecosystem Management**, Ryde TAFE NSW, 2024.
+- **Bachelor of Animal and Veterinary Bioscience (First Class Honours)**, University of Sydney, 2022. Major: Wildlife Conservation and Management.
 
 ## Publication
 
@@ -90,8 +90,9 @@ I also bring first-hand knowledge of NSW conservation work. At Nous Group I help
 
 ## Licences and certifications
 
-- Working with Children Check, First Aid and CPR, Class C driver's licence.
-- AQF3 Chemical Accreditation, Chainsaw Level 1, Construction Induction (White Card).
+Working with Children Check | First Aid and CPR | Class C manual driver's licence | AQF3 Chemical Accreditation | Chainsaw Level 1 | Construction Induction (White Card)
+
+*Copies available on request.*
 
 ## Volunteering
 
