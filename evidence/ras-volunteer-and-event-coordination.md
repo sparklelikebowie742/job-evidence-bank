@@ -2,7 +2,7 @@
 
 - **Employer / dates:** Royal Agricultural Society of NSW, Jan – Nov 2024
 - **NSW capabilities (rough level):** Plan and Prioritise (Adept); Finance (Intermediate); Procurement and Contract Management (Intermediate); Act with Integrity (Intermediate); Manage and Develop People (Intermediate); Communicate Effectively (Intermediate)
-- **Skills / keywords:** formal letters, breach notices, Sydney Royal medal, confidential personal information, travel and accommodation bookings, volunteer coordination, recruitment, scheduling, conflict-of-interest checks, event management, budget, supplier quotes, purchase orders, stakeholder correspondence, team supervision, regulations, administration
+- **Skills / keywords:** formal letters, breach notices, Sydney Royal medal, confidential personal information, travel and accommodation bookings, volunteer coordination, recruitment, scheduling, conflict-of-interest checks, event management, budget, supplier quotes, purchase orders, stakeholder correspondence, team supervision, regulations, administration, custom database, Excel, stakeholder database
 
 ## Situation
 The Royal Agricultural Society runs large competitions judged by volunteers, plus awards events.
