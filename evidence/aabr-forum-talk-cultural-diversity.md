@@ -5,7 +5,7 @@
 - **Skills / keywords:** public speaking, guest speaker, conference presentation, cultural diversity, inclusion, workforce diversity, bush regeneration industry, advocacy, hybrid event
 
 ## Situation
-AABR, the peak body for bush regenerators, held its 40th anniversary forum, a hybrid day of talks and workshops attended by 300+ people. I was on the organising working group (see `aabr-4040-forum-working-group.md`) and was also invited to speak.
+AABR, the peak body for bush regenerators, held its 40th anniversary forum, a hybrid day of talks and workshops attended by 350+ people. I was on the organising working group (see `aabr-4040-forum-working-group.md`) and was also invited to speak.
 
 ## Task
 Give a 15-minute talk on increasing cultural diversity in the bush regeneration industry.
