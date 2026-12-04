@@ -8,7 +8,7 @@
 Residents lodge service requests about bushland issues (e.g. weeds, fallen trees, encroachment). Each one first needs checking for whether the land and the issue are council's responsibility.
 
 ## Task
-Take service requests through to resolution, managed in council's customer request management (CRM) system.
+Take service requests through to resolution.
 
 ## Action
 - Confirmed land tenure and council responsibility in ArcGIS Online and council mapping software.
