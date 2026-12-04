@@ -84,7 +84,7 @@ I pick up new systems quickly and help others use them. At Wingecarribee I train
 
 I use ArcGIS as a regular part of planning and recording works.
 
-- **Mapping priority weeds.** At Wingecarribee I maintained and added to council's ArcGIS map of priority weeds across all 42 reserves, recording species, location, treatment date and herbicide. I used it to schedule follow-up treatment under the Biosecurity Act 2015.
+- **Mapping priority weeds.** At Wingecarribee I maintained and added to the Bushland and Biosecurity team's ArcGIS map of priority weeds across all 42 reserves, recording species, location, treatment date and herbicide. I used it to schedule follow-up treatment under the Biosecurity Act 2015.
 - **Land tenure and planning.** At Northern Beaches I use ArcGIS Online and council mapping software to confirm land tenure and council responsibility for service requests (100+ so far), and to plan and schedule works.
 - **Field data.** I use ArcGIS Field Maps, Survey123 and GPS to map works and record data in the field. On the Koala Sentinel Monitoring Program I navigated by GPS to drone-detected koalas.
 - **Training others.** I trained 2 new team members and 15 volunteers to use mapping tools.
@@ -92,16 +92,16 @@ I use ArcGIS as a regular part of planning and recording works.
 
 [CHECK: add anything else you've done in GIS, e.g. making your own maps or layers, setting up Field Maps or Survey123 forms, ArcGIS Pro or QGIS, or GIS units at uni. See question 6.]
 
-*Word count: 142*
+*Word count: 146*
 
 ## 7. Ability to operate independently with minimal supervision, set priorities and balance competing demands
 
 - **Working independently.** At Wingecarribee I managed around half of council's 42 reserves on my own and supervised Bushcare working bees independently.
 - **Setting priorities.** I built the yearly works program around weed biology: deciduous weeds before autumn, vines that go dormant in winter in summer, grasses in spring before they seed, and winter-active vines in winter. I put the most infested sites and local priority weeds first, and re-sequenced works when weather intervened.
-- **Stepping up.** When the nursery officer went on secondment, I took over the community nursery for six months and learnt the role within a week, keeping it producing provenance stock for council projects, Saving our Species and Land for Wildlife. My manager gave me excellent feedback.
+- **Stepping up.** When the nursery officer went on secondment, I took over the community nursery for four months and learnt the role quickly, keeping it producing provenance stock for council projects, Saving our Species and Land for Wildlife. My manager gave me excellent feedback.
 - **Balancing competing demands.** At Northern Beaches I balance two $20,000 projects, programmed regeneration across 13 reserves, and 100+ service requests, and I use Smartsheet to keep track of sites and revisit times. In 2024 I worked two jobs at once (bush regeneration at Total Earth Care and part-time events administration at the Royal Agricultural Society). In 2026 I volunteered about 6 hours a week for three months on the AABR 40/40 Forum alongside my council role.
 
-*Word count: 194*
+*Word count: 192*
 
 ## 8. Demonstrated ability to communicate to diverse audiences for example, through media, and at public workshops and events
 
@@ -121,4 +121,4 @@ I use ArcGIS as a regular part of planning and recording works.
 - Working with Children Check: held
 - National Police Check: happy to complete before starting
 
-*Total word count for the eight answers (excluding headings and CHECK notes): 1601*
+*Total word count for the eight answers (excluding headings and CHECK notes): 1603*

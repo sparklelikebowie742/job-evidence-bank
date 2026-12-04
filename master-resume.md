@@ -57,10 +57,10 @@ I plan works around the seasons and site conditions, supervise and train Bushcar
   - grasses in spring before seeding
   - winter-active vines in winter
 - Prioritised the most infested sites and scheduled strict follow-up for local priority weeds.
-- Maintained and added to council's ArcGIS map of priority weeds across all 42 sites to schedule follow-up under the Biosecurity Act 2015.
+- Maintained and added to the Bushland and Biosecurity team's ArcGIS map of priority weeds across all 42 sites to schedule follow-up under the Biosecurity Act 2015.
 - Led or co-led 10+ revegetation projects, planting 20,000+ native plants in one year with 80% survival. The largest was 3,600 sqm of Robertson Rainforest, planted with schools, community groups and volunteers, with fortnightly follow-up.
 - Propagated and planted 2,000+ Endangered *Eucalyptus macarthurii* (Camden Woollybutt) in one year from Saving our Species seed.
-- Ran the community nursery for six months while the nursery officer was on secondment, learning the role within a week:
+- Ran the community nursery for four months while the nursery officer was on secondment, learning the role quickly:
   - propagated 50+ species for council projects and Land for Wildlife
   - supervised nursery volunteers
   - received excellent feedback from my manager

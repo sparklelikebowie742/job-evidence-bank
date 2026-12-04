@@ -16,9 +16,10 @@ Manage bush regeneration across all 42 sites: about half independently, the rest
   - fast-growing deciduous vines, and vines that go dormant in winter, treated in summer
   - grasses treated in spring, before they seed in summer
   - vines still active in winter treated then
+- Timed works around weed flowering times and level of infestation.
 - Put the most heavily infested sites first, and scheduled sites with local priority weeds into the yearly program for strict follow-up.
 - Set treatment method and visit frequency for each site based on vegetation community, weed density, site size and weed species. Re-sequenced works when weather intervened.
-- Maintained and added to council's ArcGIS map of priority weeds across all 42 sites (species, location, treatment date, herbicide) to schedule follow-up under the Biosecurity Act 2015. (I didn't set the map up.)
+- Maintained and added to the Bushland and Biosecurity team's ArcGIS map of priority weeds across all 42 sites (species, location, treatment date, herbicide) to schedule follow-up under the Biosecurity Act 2015. (I didn't set the map up.)
 - Trained new team members on site.
 
 ## Result
