@@ -29,7 +29,7 @@ As a volunteer member of the working group, co-deliver the forum's admin and pla
   - Helped moderate audience questions.
 
 ## Result
-- 300+ people attended the hybrid day of talks and workshops.
+- 350+ people attended the hybrid day of talks and workshops.
 - 14 speakers and presenters coordinated, including 4 DCCEEW presenters (2 talks and 1 workshop).
 - Online attendees still joined despite the Zoom sign-in failure on the day.
 - Slido captured audience questions, comments and feedback for the organisers.

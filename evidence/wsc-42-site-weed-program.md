@@ -5,7 +5,7 @@
 - **Skills / keywords:** bush regeneration, weed control, herbicide application, works program, seasonal scheduling, priority weeds, Biosecurity Act 2015, threatened ecological communities, Biodiversity Conservation Act 2016, Southern Highlands Shale Woodland, Robertson Rainforest, ArcGIS mapping, follow-up treatment, training new staff
 
 ## Situation
-Wingecarribee Shire Council manages 42 bushland reserves totalling about 3,000 ha, including 80 ha of Southern Highlands Shale Woodland and 13 ha of Robertson Rainforest, both threatened ecological communities listed under the Biodiversity Conservation Act 2016. Most sites started at 25–50% weed cover; a few were already below 25% and in good condition.
+Wingecarribee Shire Council manages 42 bushland reserves totalling about 3,000 ha, including 80 ha of Southern Highlands Shale Woodland and 13 ha of Robertson Rainforest, both endangered ecological communities (EECs) listed under the Biodiversity Conservation Act 2016. Most sites started at 25–50% weed cover; a few were already below 25% and in good condition.
 
 ## Task
 Manage bush regeneration across all 42 sites: about half independently, the rest with a team of two working as peers. Keep priority weeds under control and meet Biosecurity Act follow-up obligations.

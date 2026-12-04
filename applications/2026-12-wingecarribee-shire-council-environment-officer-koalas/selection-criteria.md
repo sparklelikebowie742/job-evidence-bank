@@ -39,15 +39,15 @@ I have hands-on experience in natural area restoration and management, ecologica
 
 **Natural area restoration and management.** At Wingecarribee I managed bush regeneration across 42 reserves (about 3,000 ha), around half of them independently. I built the yearly works program around weed biology and the seasons, set treatment methods and visit frequency for each site based on vegetation community, weed density, site size and weed species, and put the most infested sites first. Most sites went from 25–50% weed cover to below 25%, and sites already in good condition stayed that way. At Northern Beaches I now co-manage two $20,000 restoration projects, including a 4,000 sqm eroded slope that an earlier attempt had abandoned. It is now stabilised with coir logs, jute and 1,200+ grasses, with no wash-outs after rain.
 
-**Ecological communities.** The Wingecarribee reserves included 80 ha of Southern Highlands Shale Woodland and 13 ha of Robertson Rainforest, both listed under the Biodiversity Conservation Act 2016. I led or co-led 10+ revegetation projects (20,000+ plants in one year, 80% survival), including 3,600 sqm of Robertson Rainforest. I set up 4 BAM-based monitoring plots and ran before-and-after vegetation condition assessments for council's long-term monitoring program.
+**Ecological communities.** The Wingecarribee reserves included 80 ha of Southern Highlands Shale Woodland and 13 ha of Robertson Rainforest, both listed as endangered ecological communities under the NSW Biodiversity Conservation Act 2016. I led or co-led 10+ revegetation projects (20,000+ plants in one year, 80% survival), including 3,600 sqm of Robertson Rainforest. I set up 4 BAM-based monitoring plots and ran before-and-after vegetation condition assessments for council's long-term monitoring program.
 
 **Species management.** I propagated and planted 2,000+ Endangered Camden Woollybutt from Saving our Species seed, and recorded threatened species to BioNet, including the Endangered daisy *Brachyscome mittagongensis*. I surveyed koalas on 2 annual Koala Sentinel Monitoring Program surveys, navigating by GPS to drone detections and spotlighting, and found 8 koalas each time. I also surveyed for Glossy Black Cockatoos for Saving our Species, finding 3 birds and recording feeding evidence.
 
-I also prepared sites and protected cultural heritage for cultural burns led by Aboriginal Elders, working with the RFS and council's Bushfire Management Officer.
+I also prepared sites and protected Aboriginal cultural heritage (birthing pools and axe grinding grooves) for prescribed burns, working with the RFS and council's Bushfire Management Officer.
 
 [CHECK: if any of these sites were known koala habitat, or your plantings included koala feed trees, add one sentence here. It's the strongest link to this role. See question 4.]
 
-*Word count: 292*
+*Word count: 300*
 
 ## 4. Demonstrated experience in contract and project management, including procurement
 
@@ -121,4 +121,4 @@ I use ArcGIS as a regular part of planning and recording works.
 - Working with Children Check: held
 - National Police Check: happy to complete before starting
 
-*Total word count for the eight answers (excluding headings and CHECK notes): 1603*
+*Total word count for the eight answers (excluding headings and CHECK notes): 1611*

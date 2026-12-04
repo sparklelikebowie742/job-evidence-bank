@@ -6,7 +6,7 @@ estella.xia@outlook.com | 0478 479 771 | www.linkedin.com/in/estellaxia
 
 Ecologist and council bushland field officer with nearly three years delivering bush regeneration, revegetation and threatened species recovery across NSW. I've managed bush regeneration across 42 reserves (about 3,000 ha), including 93 ha of threatened ecological communities, and planted 20,000+ native plants in a year at 80% survival. I now co-manage two $20,000 restoration projects at Northern Beaches Council.
 
-I plan works around the seasons and site conditions, supervise and train Bushcare volunteers (120+ working bees a year), and work with Local Land Services, Saving our Species, Aboriginal Elders, the RFS, contractors and residents. I use ArcGIS, Field Maps, Survey123 and BioNet to map works and record threatened species. Before moving into the field, I was a consultant at Nous Group, where I co-designed a framework for the NSW Government's Conservation and Threatened Species functions. I hold First Class Honours in Wildlife Conservation and Management and a first-author paper in Austral Entomology.
+I plan works around the seasons and site conditions, supervise and train Bushcare volunteers (120+ working bees a year), and work with Local Land Services, Saving our Species, the RFS, contractors and residents. I use ArcGIS, Field Maps, Survey123 and BioNet to map works and record threatened species. Before moving into the field, I was a consultant at Nous Group, where I co-designed a framework for the NSW Government's Conservation and Threatened Species functions. I hold First Class Honours in Wildlife Conservation and Management and a first-author paper in Austral Entomology.
 
 ## Key skills
 
@@ -49,7 +49,7 @@ I plan works around the seasons and site conditions, supervise and train Bushcar
 **Wingecarribee Shire Council** | December 2024 – May 2026
 
 - Managed bush regeneration across 42 reserves (about 3,000 ha treated): around half independently, the rest with a team of two.
-- The reserves included 80 ha of Southern Highlands Shale Woodland and 13 ha of Robertson Rainforest, both listed under the Biodiversity Conservation Act 2016.
+- The reserves included 80 ha of Southern Highlands Shale Woodland and 13 ha of Robertson Rainforest, both listed as endangered ecological communities (EECs) under the NSW Biodiversity Conservation Act 2016.
 - Brought most sites from 25–50% weed cover to below 25%, and kept sites already in good condition that way.
 - Built the yearly works program around weed biology:
   - deciduous weeds before autumn
@@ -70,7 +70,7 @@ I plan works around the seasons and site conditions, supervise and train Bushcar
   - reported incidents
 - Ran planting events with 3 schools and 10 community events, with up to 50 participants each, adjusting tasks for different ages, language backgrounds and fitness levels.
 - Represented council at 4 weed education events with Local Land Services (up to 60 landholders each), giving plain-language advice on priority weeds.
-- Prepared burn areas and protected cultural heritage sites (birthing pools, axe grinding grooves) for cultural burns led by Aboriginal Elders, with the RFS and council's Bushfire Management Officer.
+- Prepared burn areas and protected cultural heritage sites (birthing pools, axe grinding grooves) for prescribed burns, with the RFS and council's Bushfire Management Officer.
 - Set up 4 BAM-based monitoring plots and ran vegetation condition assessments for council's long-term monitoring program.
 - Recorded threatened species to BioNet, including the Endangered daisy *Brachyscome mittagongensis*.
 - Fauna surveys:
@@ -131,7 +131,7 @@ I plan works around the seasons and site conditions, supervise and train Bushcar
 ### Working Group Member and Guest Speaker, AABR 40/40 Forum
 **Australian Association of Bush Regenerators (AABR)** | 2026 (about 3 months)
 
-- Co-delivered the admin and planning for AABR's 40th anniversary forum (27 November 2026, Surry Hills), a hybrid day of talks and workshops attended by 300+ people, as part of a working group of 8 including paid AABR staff.
+- Co-delivered the admin and planning for AABR's 40th anniversary forum (27 November 2026, Surry Hills), a hybrid day of talks and workshops attended by 350+ people, as part of a working group of 8 including paid AABR staff.
 - Took minutes at working group meetings, followed up actions and reported to the working group committee.
 - Coordinated all 14 speakers and presenters, including 4 DCCEEW presenters (2 talks and a workshop): drafted invitation and briefing emails, collected bios, slides and materials, chased late confirmations, and liaised with presenters on the day.
 - Built the program and run sheet, created a Slido for audience questions, comments and feedback, and handled registrations and attendee enquiries.

@@ -64,7 +64,7 @@ ArcGIS / ArcGIS Online, ArcGIS Field Maps, Survey123, council enterprise mapping
 
 ## Volunteering
 - Bushcare volunteer, Northern Beaches Bushcare and Lane Cove Bushcare, about 3 years in total.
-- Volunteer working group member, AABR 40/40 Forum (Australian Association of Bush Regenerators' 40th anniversary forum, 27 Nov 2026, Surry Hills), 2026: about 3 months, ~6 hours a week. Co-delivered admin and planning, took minutes and followed up actions, coordinated 14 speakers (including 4 DCCEEW presenters: 2 talks, 1 workshop), ran Slido and the event tech on the day; 300+ attendees (hybrid). Also a guest speaker: 15-minute talk on increasing cultural diversity in the bush regeneration industry. Invited to join the AABR Board (not yet accepted).
+- Volunteer working group member, AABR 40/40 Forum (Australian Association of Bush Regenerators' 40th anniversary forum, 27 Nov 2026, Surry Hills), 2026: about 3 months, ~6 hours a week. Co-delivered admin and planning, took minutes and followed up actions, coordinated 14 speakers (including 4 DCCEEW presenters: 2 talks, 1 workshop), ran Slido and the event tech on the day; 350+ attendees (hybrid). Also a guest speaker: 15-minute talk on increasing cultural diversity in the bush regeneration industry. Invited to join the AABR Board (not yet accepted).
 
 ## Referees
 - Available on request (Estella will add details herself).

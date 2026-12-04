@@ -13,7 +13,7 @@ I do my best work with people on the ground. I've given plain-language weed advi
 ### Bush Regeneration Field Officer
 **Northern Beaches Council** | June 2026 – present
 
-- Co-manages two restoration projects, each with a $20,000 budget, from site assessment and restoration strategy through to erosion control, revegetation, follow-up and watering. Chose species, materials and budgets, and scheduled works against the wider reserve program.
+- Co-manages two restoration projects, each with a $20,000 budget, from site assessment and restoration strategy through to erosion control, revegetation, follow-up and watering. Chooses species, materials and budgets, and schedules works against the wider reserve program.
 - Restored a 4,000 sqm eroded slope between residential blocks that an earlier attempt had abandoned: installed coir logs, jute mat and netting, controlled vines and woody weeds, and planted 1200+ native grasses.
 - Running staged primary weed control on a 10,000 sqm urban site infested with vines and woody weeds (800 sqm cleared so far).
 - Delivers programmed bush regeneration across 13 bushland reserves and collects local provenance seed from 20+ species for council nurseries.
