@@ -42,6 +42,7 @@ Sectors: NSW Government, local council, private / not-for-profit.
 
 ## Education
 - Bachelor of Animal and Veterinary Bioscience (First Class Honours), University of Sydney, 2022. Major: Wildlife Conservation and Management.
+  - Honours research: with colleagues, a 5-year dataset (2017–2022) of about 1,000 bee samples from 58 wild stingless bee nests. Compiled genetic data in Excel and GeneMapper, combined genotypes with DNA barcoding species IDs, ran Fisher's exact tests in R, and graphed results (see `evidence/honours-genetic-data-analysis.md`).
 - Certificate III in Conservation and Ecosystem Management, Ryde TAFE NSW, 2024. Included work on Cumberland Plain Woodland (no paid work on the Cumberland Plain yet).
 
 ## Publication
@@ -60,7 +61,7 @@ Sectors: NSW Government, local council, private / not-for-profit.
 - Conflict resolution and management.
 
 ## Tools and systems
-ArcGIS / ArcGIS Online, ArcGIS Field Maps, Survey123, council enterprise mapping software, BioNet, NatureMapr, GPS, Smartsheet, Ci Anywhere, SolvSafety, Content Manager (TRIM), SharePoint, Microsoft Office (Excel, Word, PowerPoint, Outlook), MS Teams (daily), Zoom, Slido, Google Drive, Moodle (about 12 years as a student).
+ArcGIS / ArcGIS Online, ArcGIS Field Maps, Survey123, council enterprise mapping software, BioNet, NatureMapr, GPS, Smartsheet, Ci Anywhere, SolvSafety, Content Manager (TRIM), SharePoint, Microsoft Office (Excel including formulas, pivot tables and graphs; Word, PowerPoint, Outlook), R (statistics, Honours), GeneMapper (genetic data, Honours), MS Teams (daily), Zoom, Slido, Google Drive, Moodle (about 12 years as a student).
 
 ## Volunteering
 - Bushcare volunteer, Northern Beaches Bushcare and Lane Cove Bushcare, about 3 years in total.

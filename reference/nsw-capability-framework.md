@@ -38,6 +38,20 @@ In plain English: you act honestly and professionally, help others follow the ru
 
 Seen in: DCCEEW NPWS Assistant Community Engagement Officer (Clerk 5/6), Nov 2026.
 
+### Display Resilience and Courage — Intermediate
+*Be open and honest, prepared to express your views, and willing to accept and commit to change.*
+
+Official indicators:
+- Be flexible and adaptable and respond quickly when situations change
+- Offer own opinion and raise challenging issues
+- Listen when ideas are challenged and respond appropriately
+- Work through challenges
+- Remain calm and focused in challenging situations
+
+In plain English: you adapt quickly when plans change, speak up and raise hard issues, take criticism of your ideas well, push through obstacles, and keep a cool head under pressure.
+
+Seen in: DCCEEW Assistant Project Officer - Threatened Species (Environment Officer Class 5), Dec 2026.
+
 ## Relationships
 
 ### Communicate Effectively — Intermediate
@@ -54,7 +68,7 @@ Official indicators:
 
 In plain English: you write and speak clearly and simply, listen well, ask good questions, use inclusive language, and read the room.
 
-Seen in: DCCEEW NPWS Executive Coordinator (Clerk 7/8), Nov 2026; DCCEEW NPWS Assistant Community Engagement Officer (Clerk 5/6), Nov 2026.
+Seen in: DCCEEW NPWS Executive Coordinator (Clerk 7/8), Nov 2026; DCCEEW NPWS Assistant Community Engagement Officer (Clerk 5/6), Nov 2026; DCCEEW Assistant Project Officer - Threatened Species (Environment Officer Class 5), Dec 2026.
 
 ### Commit to Customer Service — Intermediate
 *Provide customer-focused services in line with public sector and organisational objectives.*
@@ -88,6 +102,20 @@ In plain English: you own the quality of the service, shape processes around wha
 
 Seen in: DCCEEW NPWS Assistant Community Engagement Officer (Clerk 5/6), Nov 2026.
 
+### Influence and Negotiate — Foundational
+*Gain consensus and commitment from others, and resolve issues and conflicts.*
+
+Official indicators:
+- Use facts to support claims
+- Help to find solutions that contribute to positive outcomes
+- Contribute to resolving differences with other staff or stakeholders
+- Respond to conflict without worsening the situation and refer to a supervisor where appropriate
+- Know when to withdraw from a conflict situation
+
+In plain English: you back up what you say with facts, help find solutions everyone can live with, stay calm in a disagreement, and know when to hand it to your supervisor or step back.
+
+Seen in: DCCEEW Assistant Project Officer - Threatened Species (Environment Officer Class 5), Dec 2026.
+
 ## Results
 
 ### Deliver Results — Intermediate
@@ -117,7 +145,7 @@ Official indicators:
 
 In plain English: you work out what information you need, research it, recommend practical fixes, ask others for ideas, and look for better ways of doing things.
 
-Seen in: DCCEEW NPWS Assistant Community Engagement Officer (Clerk 5/6), Nov 2026.
+Seen in: DCCEEW NPWS Assistant Community Engagement Officer (Clerk 5/6), Nov 2026; DCCEEW Assistant Project Officer - Threatened Species (Environment Officer Class 5), Dec 2026.
 
 ### Plan and Prioritise — Intermediate
 *Plan to achieve priority outcomes and respond flexibly to changing circumstances.*
@@ -159,17 +187,17 @@ Official indicators:
 
 In plain English: you research to support a project, help write its plans and cost and time estimates, help review how it's going, and flag it early when something drifts off plan.
 
-Seen in: DCCEEW NPWS Executive Coordinator (Clerk 7/8), Nov 2026; DCCEEW NPWS Assistant Community Engagement Officer (Clerk 5/6), Nov 2026.
+Seen in: DCCEEW NPWS Executive Coordinator (Clerk 7/8), Nov 2026; DCCEEW NPWS Assistant Community Engagement Officer (Clerk 5/6), Nov 2026; DCCEEW Assistant Project Officer - Threatened Species (Environment Officer Class 5), Dec 2026.
 
 ## Complementary capabilities seen so far (one-line descriptions only)
 
 These come from the complementary capabilities list in a role description, which gives a one-line description but no behavioural indicators.
 
-- Display Resilience and Courage: be open and honest, prepared to express your views, and willing to accept and commit to change.
+- Display Resilience and Courage: be open and honest, prepared to express your views, and willing to accept and commit to change. (Full Intermediate indicators above.)
 - Manage Self: show drive and motivation, an ability to self-reflect and a commitment to learning.
 - Value Diversity and Inclusion: demonstrate inclusive behaviour and show respect for diverse backgrounds, experiences and perspectives.
 - Work Collaboratively: collaborate with others and value their contribution.
-- Influence and Negotiate: gain consensus and commitment from others, and resolve issues and conflicts.
+- Influence and Negotiate: gain consensus and commitment from others, and resolve issues and conflicts. (Full Foundational indicators above.)
 - Demonstrate Accountability: be proactive and responsible for own actions, and adhere to legislation, policy and guidelines.
 - Finance: understand and apply financial processes to achieve value for money and minimise financial risk.
 - Procurement and Contract Management: understand and apply procurement processes to ensure effective purchasing and contract performance.

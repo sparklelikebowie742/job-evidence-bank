@@ -12,7 +12,7 @@ Collect before-and-after vegetation data and record threatened species found dur
 
 ## Action
 - Set up and surveyed 4 monitoring plots based on the Biodiversity Assessment Method (as a non-accredited assessor, with adapted plot sizes), plus vegetation condition assessments before and after works.
-- Added the data to council records for the long-term monitoring program.
+- Added the data to council records for the long-term monitoring program. (I collected and entered the data; I didn't analyse it.)
 - Recorded threatened species sightings to BioNet, including the Endangered daisy Brachyscome mittagongensis.
 
 ## Result

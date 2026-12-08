@@ -19,6 +19,7 @@ I plan works around the seasons and site conditions, supervise and train Bushcar
 - **Community and volunteers:** Bushcare supervision, safety inductions, training, school and community planting events, landholder weed education.
 - **Training and communication:** trained 10+ new staff and volunteers on the job; supervised a work experience student; presented scientific ideas to academics, teachers and students; wrote guides and info sheets on environmental issues and biosecurity for landholders.
 - **WHS:** toolbox talks, risk identification and controls, chemical records and storage, incident reporting, first aid.
+- **Data management and analysis:** cleaning, combining and analysing long-term datasets; R (statistics), Excel (formulas, pivot tables, graphs), GeneMapper, custom databases.
 - **Technology:** ArcGIS and ArcGIS Online, Field Maps, Survey123, BioNet, NatureMapr, GPS, Smartsheet, Ci Anywhere, SolvSafety, Content Manager (TRIM), SharePoint, council mapping software, Microsoft Office, MS Teams, Zoom, Slido, Moodle.
 
 ## Professional experience
@@ -87,6 +88,7 @@ I plan works around the seasons and site conditions, supervise and train Bushcar
 **Royal Agricultural Society of NSW** | January – November 2024
 
 - Recruited, vetted and scheduled 1,000+ volunteer judges and stewards across 11 competitions, including conflict-of-interest checks.
+- Maintained datasets of 1,000+ volunteers, judges and exhibitors, built from form data and 40 years of exhibitor records, and analysed participation trends to find competitions with dwindling entries.
 - Oversaw a team of four handling 10,000+ competition entries in line with competition regulations.
 - Delivered two awards events for up to 150 guests each (one of them inaugural), on time and within budgets of up to $30,000.
 - Sourced and compared supplier quotes, recommended suppliers, processed purchase orders, and handled fees and refunds.
@@ -100,9 +102,19 @@ I plan works around the seasons and site conditions, supervise and train Bushcar
 - Ran stakeholder consultation for NSW Environment and Heritage and other government clients, and synthesised the input into findings and recommendations.
 - Wrote briefing notes for managers and directors on all my projects, and liaised closely with C-suite executives.
 - Restructured the reporting format for committees in a NSW local health district.
+- Built a heat map showing where reports were duplicated, to inform a review of reporting structures for a NSW Government health client.
 - Prepared reports and presentations for senior government stakeholders, handled confidential client material, and met timelines across concurrent engagements.
 
-## Other field research
+## Research
+
+### Honours research
+**University of Sydney** | 2022
+
+- With colleagues, built a 5-year dataset (2017–2022) from about 1,000 bee samples across 58 wild stingless bee nests.
+- Compiled raw genetic data in Excel and GeneMapper, then combined genotypes (8 microsatellite markers) with DNA barcoding species IDs to track each nest's queen across four sampling years and classify every change.
+- Analysed species composition, colony mortality and queen lifespan, ran Fisher's exact tests in R, and presented results in graphs. Published as first author in Austral Entomology (2025).
+
+### Other field research
 
 - Research field assistant, Centre for Tropical Environmental and Sustainability Science, 2024: invertebrate surveys across 360 experimental bee hotels in North Queensland.
 - Research field assistant, University of Sydney, 2021: camera and baited trapping, and safely handled and released 26 brushtail possums under animal ethics approval.
